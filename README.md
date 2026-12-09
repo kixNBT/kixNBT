@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="foehn-logo-dark.png">
-    <img src="d8eb6033-efa3-4234-b573-a2642fbf4505" alt="Foehn AI logo" width="110">
+    <img src="d8eb6033-efa3-4234-b573-a2642fbf4505.png" alt="Foehn AI logo" width="110">
   </picture>
 </p>
 
